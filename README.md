@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Animated Tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2800&pause=1000&color=8B7CFF&center=true&vCenter=true&width=640&lines=Building+AI-powered+learning+tools+%F0%9F%95%B3%EF%B8%8F;Full-Stack+%2B+FastAPI+%2B+React+%2B+RAG+%E2%9A%A1;Dark+mode+developer.+Shipping+real+code+%F0%9F%9A%80" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2800&pause=1000&color=8B7CFF&center=true&vCenter=true&width=640&lines=Building+AI-powered+learning+tools+%F0%9F%95%B3%EF%B8%8F;Full-Stack+%2B+FastAPI+%2B+React+%2B+RAG+%E2%9A%A1;Turning+ideas+into+shipping+code+%F0%9F%9A%80" alt="Typing intro" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sanvith10&label=Profile+Views&color=151925&labelColor=05060a&style=flat-square" alt="Profile Views" />
@@ -22,7 +22,6 @@
 ```yaml
 name: H N Sanvith Patel
 handle: "@sanvith10"
-theme: "obsidian dark"
 focus:
   - Agentic AI & RAG Systems
   - Full-Stack Web Apps (React + FastAPI)
