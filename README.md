@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Custom Animated Black Hole Hero -->
-<img src="./black-hole.svg?v=2" alt="Sanvith Patel — Black Hole Event Horizon Banner" width="100%" />
+<img src="./black-hole-v2.svg" alt="Sanvith Patel — Black Hole Event Horizon Banner" width="100%" />
 
 <br/>
 
