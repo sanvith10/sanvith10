@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Sanvith Patel — Black Hole Event Horizon Banner">
+  <defs>
+    <!-- Pure Obsidian Space Backdrop -->
+    <radialGradient id="spaceBg" cx="68%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#110d1e" />
+      <stop offset="45%" stop-color="#08090f" />
+      <stop offset="100%" stop-color="#040508" />
+    </radialGradient>
+
+    <!-- Soft Cosmic Glow -->
+    <radialGradient id="violetGlow" cx="68%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#8b7cff" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#5b4be2" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="68%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#ff9f43" stop-opacity="0.45" />
+      <stop offset="45%" stop-color="#ff6b6b" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Accretion Disk Gradients -->
+    <linearGradient id="diskGradBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5b4be2" stop-opacity="0.2" />
+      <stop offset="22%" stop-color="#ff9f43" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#fff3c4" stop-opacity="1" />
+      <stop offset="78%" stop-color="#ff6b6b" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#8b7cff" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="diskGradFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#36d6c5" stop-opacity="0.25" />
+      <stop offset="20%" stop-color="#8b7cff" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#ffeaa7" stop-opacity="1" />
+      <stop offset="80%" stop-color="#ff9f43" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#8b7cff" stop-opacity="0.18" />
+    </linearGradient>
+
+    <!-- Photon Ring -->
+    <radialGradient id="photonRing" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#000000" stop-opacity="1" />
+      <stop offset="79%" stop-color="#ffcf70" stop-opacity="0.95" />
+      <stop offset="86%" stop-color="#8b7cff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#8b7cff" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <filter id="wideBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="320" rx="20" ry="20" />
+    </clipPath>
+
+    <style>
+      .star { fill: #e8eaf6; }
+      .t1 { animation: twinkle 3.1s ease-in-out infinite; }
+      .t2 { animation: twinkle 4.7s ease-in-out infinite 1.2s; }
+      .t3 { animation: twinkle 3.8s ease-in-out infinite 2.4s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
+      .pulseRing { animation: pulse 4.5s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      .title {
+        font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+        font-weight: 800;
+        fill: #f4f5fa;
+        letter-spacing: -0.6px;
+      }
+      .subtitle {
+        font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+        font-weight: 500;
+        fill: #9aa3b8;
+        letter-spacing: 0.4px;
+      }
+      .badge {
+        font-family: 'SFMono-Regular', Consolas, monospace;
+        font-size: 11px;
+        fill: #8b7cff;
+        letter-spacing: 1.5px;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Deep Obsidian Background -->
+    <rect width="900" height="320" fill="url(#spaceBg)" />
+    <rect width="900" height="320" fill="url(#violetGlow)" />
+    <rect width="900" height="320" fill="url(#amberGlow)" />
+
+    <!-- Subtle Starfield -->
+    <g>
+      <circle class="star t1" cx="42" cy="36" r="1.2" />
+      <circle class="star t2" cx="104" cy="84" r="0.9" />
+      <circle class="star t3" cx="192" cy="26" r="1.4" />
+      <circle class="star t1" cx="288" cy="58" r="1.0" />
+      <circle class="star t2" cx="384" cy="24" r="1.1" />
+      <circle class="star t3" cx="472" cy="48" r="0.9" />
+      <circle class="star t1" cx="68" cy="222" r="1.1" />
+      <circle class="star t2" cx="146" cy="284" r="1.3" />
+      <circle class="star t3" cx="268" cy="292" r="0.9" />
+      <circle class="star t1" cx="378" cy="268" r="1.2" />
+      <circle class="star t2" cx="848" cy="42" r="1.4" />
+      <circle class="star t3" cx="826" cy="108" r="1.0" />
+      <circle class="star t1" cx="868" cy="204" r="1.3" />
+      <circle class="star t2" cx="804" cy="276" r="1.1" />
+      <circle class="star t3" cx="508" cy="282" r="1.0" />
+      <circle class="star t1" cx="38" cy="146" r="0.9" />
+    </g>
+
+    <!-- Gargantua-Style Animated Black Hole -->
+    <g transform="translate(650, 160) rotate(-14)">
+      <!-- Wide Ambient Accretion Halo -->
+      <ellipse cx="0" cy="0" rx="205" ry="38" fill="none" stroke="url(#diskGradBack)" stroke-width="26" opacity="0.28" filter="url(#wideBlur)" />
+
+      <!-- Back Gravitational Lensing Arc (Upper Bent Light) -->
+      <path d="M -112,0 A 112,84 0 0,1 112,0" fill="none" stroke="url(#diskGradBack)" stroke-width="14" opacity="0.88" filter="url(#softBlur)" />
+      <path d="M -102,0 A 102,76 0 0,1 102,0" fill="none" stroke="#ffeaa7" stroke-width="3.5" opacity="0.72" />
+
+      <!-- Back Half of Accretion Disk -->
+      <path d="M -190,0 A 190,34 0 0,1 190,0" fill="none" stroke="url(#diskGradBack)" stroke-width="16" opacity="0.82" filter="url(#softBlur)" />
+
+      <!-- Event Horizon Shadow Core + Photon Ring -->
+      <circle class="pulseRing" cx="0" cy="0" r="88" fill="url(#photonRing)" />
+      <circle cx="0" cy="0" r="56" fill="#000000" />
+      <circle cx="0" cy="0" r="58" fill="none" stroke="#ffd98a" stroke-width="2.2" opacity="0.85" />
+      <circle cx="0" cy="0" r="61" fill="none" stroke="#8b7cff" stroke-width="1.2" opacity="0.55" />
+
+      <!-- Front Lensing Lower Rim -->
+      <path d="M -86,0 A 86,62 0 0,0 86,0" fill="none" stroke="#8b7cff" stroke-width="6" opacity="0.48" filter="url(#softBlur)" />
+
+      <!-- Front Half of Accretion Disk (sweeps across the black hole shadow) -->
+      <path d="M -202,0 A 202,34 0 0,0 202,0" fill="none" stroke="url(#diskGradFront)" stroke-width="15" opacity="0.92" filter="url(#softBlur)" />
+      <path d="M -192,0 A 192,31 0 0,0 192,0" fill="none" stroke="#fff3c4" stroke-width="2.5" opacity="0.92" />
+
+      <!-- Orbiting Relativistic Matter Particles -->
+      <g>
+        <circle r="2.6" fill="#ffeaa7" />
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M -178,0 A 178,30 0 1,0 178,0 A 178,30 0 1,0 -178,0" />
+      </g>
+      <g>
+        <circle r="2.2" fill="#36d6c5" />
+        <animateMotion dur="6.4s" repeatCount="indefinite" path="M 152,0 A 152,25 0 1,0 -152,0 A 152,25 0 1,0 152,0" />
+      </g>
+      <g>
+        <circle r="2.0" fill="#c4b5fd" />
+        <animateMotion dur="8.1s" repeatCount="indefinite" path="M 0,-74 A 104,74 0 1,0 0,74 A 104,74 0 1,0 0,-74" />
+      </g>
+    </g>
+
+    <!-- Left Typography -->
+    <g transform="translate(52, 108)">
+      <text class="badge" x="0" y="0">EVENT HORIZON • @SANVITH10</text>
+      <text class="title" x="0" y="50" font-size="44">Sanvith Patel</text>
+      <text class="subtitle" x="0" y="84" font-size="16">Full-Stack &amp; AI Builder • Dark Mode Always</text>
+      <rect x="0" y="106" width="112" height="3.5" rx="2" fill="#8b7cff" />
+      <rect x="120" y="106" width="44" height="3.5" rx="2" fill="#ff9f43" />
+    </g>
+
+    <!-- Subtle Dark Glass Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="19.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+  </g>
+</svg>
